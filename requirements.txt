@@ -1,0 +1,5 @@
+# Server SiGudang (mode simulasi dan live)
+fastapi>=0.110
+uvicorn>=0.29
+streamlit>=1.57
+pandas
